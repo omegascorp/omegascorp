@@ -2,7 +2,7 @@
 
 Full-stack engineer with 19 years of shipping software from empty repo to production, including six years leading teams of up to 37 engineers.
 
-I'm a **Founding Engineer at <img src="assets/modelence.svg" width="20" height="20" align="center" alt=""> [Modelence](https://modelence.com)** (Y Combinator S25). Modelence is an [open-source full-stack TypeScript framework](https://github.com/modelence/modelence) for production web apps, with authentication, database setup, scheduled jobs and monitoring built in. Its [App Builder](https://cloud.modelence.com) generates and deploys a whole app from a single prompt.
+I'm a **Founding Engineer at <img src="assets/modelence.svg" width="20" height="20" align="center" alt=""> [Modelence](https://modelence.com)** (Y Combinator S25). Modelence is a production cloud on AWS: deploy apps from Claude Code, Cursor or Codex, with databases, scaling and monitoring set up on the first deploy. It runs Next.js, Rails, Django, Docker and many more stacks, alongside its own [open-source web framework](https://github.com/modelence/modelence).
 
 Previously: Engineering Manager at CodeSignal, Lead Engineer at Playco, JavaScript Department Head at EPAM, and co-founder/CTO of CodeTrace.
 
