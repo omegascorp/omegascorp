@@ -8,13 +8,13 @@ Previously: Engineering Manager at CodeSignal, Lead Engineer at Playco, JavaScri
 
 ## Side projects
 
-| Product | What it does | Built with |
-| --- | --- | --- |
-| <img src="assets/alienart.svg" width="20" height="20" align="center" alt="">&nbsp;[AlienArt.io](https://alienart.io) | Animated chart videos from your own data (bar chart races, map races, comparisons), rendered to MP4. Solo founder since 2020; 6,000 monthly active users, 100+ paying customers | React, Konva, Node.js, MongoDB, RabbitMQ |
-| <img src="assets/reponly.png" width="20" height="20" align="center" alt="">&nbsp;[Reponly](https://reponly.com) | Live support chat for founders who run more than one product, with every product's chats in one inbox | Next.js, MongoDB, Soketi |
-| <img src="assets/resonly.svg" width="20" height="20" align="center" alt="">&nbsp;[Resonly](https://resonly.com) | Feature request boards on your own domain that turn customer feedback into clear priorities | Next.js, MongoDB |
-| <img src="assets/c4cclub.png" width="20" height="20" align="center" alt="">&nbsp;[c4c.club](https://c4c.club) | Click 4 Click: founders show each other's ads and earn credits to promote their own projects | Next.js, MongoDB, Stripe |
-| <img src="assets/16bitink.png" width="20" height="20" align="center" alt="">&nbsp;[16bit.ink](https://16bit.ink) | Small pen-drawn browser games (InkFish, InkGecko, InkMine). Free to play, with no download | Astro, Phaser |
+|   | Product | What it does | Built with |
+| --- | --- | --- | --- |
+| <img src="assets/alienart.svg" width="20" height="20" align="center" alt=""> | [AlienArt.io](https://alienart.io) | Animated chart videos from your own data (bar chart races, map races, comparisons), rendered to MP4. Solo founder since 2020; 6,000 monthly active users, 100+ paying customers | React, Konva, Node.js, MongoDB, RabbitMQ |
+| <img src="assets/reponly.png" width="20" height="20" align="center" alt=""> | [Reponly](https://reponly.com) | Live support chat for founders who run more than one product, with every product's chats in one inbox | Next.js, MongoDB, Soketi |
+| <img src="assets/resonly.svg" width="20" height="20" align="center" alt=""> | [Resonly](https://resonly.com) | Feature request boards on your own domain that turn customer feedback into clear priorities | Next.js, MongoDB |
+| <img src="assets/c4cclub.png" width="20" height="20" align="center" alt=""> | [c4c.club](https://c4c.club) | Click 4 Click: founders show each other's ads and earn credits to promote their own projects | Next.js, MongoDB, Stripe |
+| <img src="assets/16bitink.png" width="20" height="20" align="center" alt=""> | [16bit.ink](https://16bit.ink) | Small pen-drawn browser games (InkFish, InkGecko, InkMine). Free to play, with no download | Astro, Phaser |
 
 ## Open source
 
